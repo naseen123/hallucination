@@ -1,0 +1,1 @@
+Project Titan is an internal document about a fictional space mission. The mission objective is to test autonomous navigation systems on Mars.
